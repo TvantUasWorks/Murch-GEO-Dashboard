@@ -1,13 +1,13 @@
 {
   "schema": "tvant.client-portal.snapshot.v1",
   "project": "MURCH PV",
-  "published_at": "2026-11-23T10:01:11+00:00",
+  "published_at": "2026-12-09T17:56:15+00:00",
   "counting_basis": "Documentary coverage; not electrical acceptance. Vdc may include legacy unclassified records where no explicit Vdc are present.",
   "activities": [
     {
       "id": "vdc",
       "name": "Polarity & Continuity (Vdc)",
-      "complete": 406,
+      "complete": 412,
       "scope": 419,
       "unit": "LBD"
     },
@@ -21,7 +21,7 @@
     {
       "id": "continuity",
       "name": "Grounding Continuity",
-      "complete": 18,
+      "complete": 23,
       "scope": 23,
       "unit": "BLOCK"
     },
@@ -245,7 +245,7 @@
       {
         "name": "12B",
         "scope": 107,
-        "complete": 95
+        "complete": 101
       }
     ],
     "zone": [
@@ -267,7 +267,7 @@
       {
         "name": "D",
         "scope": 18,
-        "complete": 6
+        "complete": 12
       },
       {
         "name": "E",
@@ -334,7 +334,7 @@
       {
         "name": "INV10",
         "scope": 18,
-        "complete": 6
+        "complete": 12
       },
       {
         "name": "INV11",
@@ -665,7 +665,7 @@
         "activities": {
           "vdc": {
             "scope": 107,
-            "complete": 95,
+            "complete": 101,
             "unit": "LBD"
           },
           "iv": {
@@ -682,7 +682,7 @@
           },
           "continuity": {
             "scope": 6,
-            "complete": 1,
+            "complete": 6,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -840,7 +840,7 @@
           },
           "continuity": {
             "scope": 2,
-            "complete": 0,
+            "complete": 2,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -968,7 +968,7 @@
         "activities": {
           "vdc": {
             "scope": 18,
-            "complete": 6,
+            "complete": 12,
             "unit": "LBD"
           },
           "iv": {
@@ -984,7 +984,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -1140,7 +1140,7 @@
           },
           "continuity": {
             "scope": 6,
-            "complete": 4,
+            "complete": 6,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -1881,7 +1881,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -1978,7 +1978,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -2155,7 +2155,7 @@
         "activities": {
           "vdc": {
             "scope": 18,
-            "complete": 6,
+            "complete": 12,
             "unit": "LBD"
           },
           "iv": {
@@ -2172,7 +2172,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -2754,7 +2754,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -2851,7 +2851,7 @@
           },
           "continuity": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "BLOCK"
           },
           "vlf": {
@@ -3743,5 +3743,5 @@
     }
   },
   "visibility": "Aggregated client publication only; no raw measurements, names, attachments or original results.",
-  "report_date": "2026-11-23"
+  "report_date": "2026-12-09"
 }
