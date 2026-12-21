@@ -1,7 +1,7 @@
 {
   "schema": "tvant.client-portal.snapshot.v1",
   "project": "MURCH PV",
-  "published_at": "2026-12-20T19:01:23+00:00",
+  "published_at": "2026-12-21T18:00:33+00:00",
   "counting_basis": "Documentary coverage; not electrical acceptance. Vdc may include legacy unclassified records where no explicit Vdc are present.",
   "activities": [
     {
@@ -14,7 +14,7 @@
     {
       "id": "grounding",
       "name": "Grounding Resistance",
-      "complete": 20,
+      "complete": 23,
       "scope": 23,
       "unit": "INV"
     },
@@ -677,7 +677,7 @@
           },
           "grounding": {
             "scope": 6,
-            "complete": 3,
+            "complete": 6,
             "unit": "INV"
           },
           "continuity": {
@@ -835,7 +835,7 @@
           },
           "grounding": {
             "scope": 2,
-            "complete": 0,
+            "complete": 2,
             "unit": "INV"
           },
           "continuity": {
@@ -979,7 +979,7 @@
           },
           "grounding": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "INV"
           },
           "continuity": {
@@ -1876,7 +1876,7 @@
           },
           "grounding": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "INV"
           },
           "continuity": {
@@ -1973,7 +1973,7 @@
           },
           "grounding": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "INV"
           },
           "continuity": {
@@ -2167,7 +2167,7 @@
           },
           "grounding": {
             "scope": 1,
-            "complete": 0,
+            "complete": 1,
             "unit": "INV"
           },
           "continuity": {
@@ -3743,5 +3743,5 @@
     }
   },
   "visibility": "Aggregated client publication only; no raw measurements, names, attachments or original results.",
-  "report_date": "2026-12-20"
+  "report_date": "2026-12-21"
 }
